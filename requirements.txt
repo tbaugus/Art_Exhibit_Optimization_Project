@@ -1,0 +1,4 @@
+# Optimization Final Project — Case Study 2: The Exhibition
+# Python 3.8+
+
+pulp>=2.7.0
